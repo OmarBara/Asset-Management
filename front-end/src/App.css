@@ -1,0 +1,15 @@
+/* Custom Theme Utilities */
+.bg-purple {
+  background-color: #8b5cf6 !important;
+  color: #ffffff !important;
+}
+
+.bg-teal {
+  background-color: #0d9488 !important;
+  color: #ffffff !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
